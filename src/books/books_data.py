@@ -1,0 +1,22 @@
+books = [
+    {"id": 1, "title": "The Great Gatsby", "author": "F. Scott Fitzgerald", "publisher": "Scribner", "published_date": "1925-04-10", "page_count": 180, "language": "English"},
+    {"id": 2, "title": "Clean Code", "author": "Robert C. Martin", "publisher": "Prentice Hall", "published_date": "2008-08-01", "page_count": 464, "language": "English"},
+    {"id": 3, "title": "1984", "author": "George Orwell", "publisher": "Secker & Warburg", "published_date": "1949-06-08", "page_count": 328, "language": "English"},
+    {"id": 4, "title": "Fluent Python", "author": "Luciano Ramalho", "publisher": "O'Reilly Media", "published_date": "2015-08-20", "page_count": 766, "language": "English"},
+    {"id": 5, "title": "The Hobbit", "author": "J.R.R. Tolkien", "publisher": "George Allen & Unwin", "published_date": "1937-09-21", "page_count": 310, "language": "English"},
+    {"id": 6, "title": "To Kill a Mockingbird", "author": "Harper Lee", "publisher": "J.B. Lippincott & Co.", "published_date": "1960-07-11", "page_count": 281, "language": "English"},
+    {"id": 7, "title": "The Pragmatic Programmer", "author": "Andrew Hunt", "publisher": "Addison-Wesley", "published_date": "1999-10-30", "page_count": 352, "language": "English"},
+    {"id": 8, "title": "Crime and Punishment", "author": "Fyodor Dostoevsky", "publisher": "The Russian Messenger", "published_date": "1866-01-01", "page_count": 671, "language": "Russian"},
+    {"id": 9, "title": "Introduction to Algorithms", "author": "Thomas H. Cormen", "publisher": "MIT Press", "published_date": "1990-09-01", "page_count": 1312, "language": "English"},
+    {"id": 10, "title": "Brave New World", "author": "Aldous Huxley", "publisher": "Chatto & Windus", "published_date": "1932-05-01", "page_count": 311, "language": "English"},
+    {"id": 11, "title": "The Catcher in the Rye", "author": "J.D. Salinger", "publisher": "Little, Brown", "published_date": "1951-07-16", "page_count": 234, "language": "English"},
+    {"id": 12, "title": "Refactoring", "author": "Martin Fowler", "publisher": "Addison-Wesley", "published_date": "1999-07-08", "page_count": 448, "language": "English"},
+    {"id": 13, "title": "The Alchemist", "author": "Paulo Coelho", "publisher": "HarperTorch", "published_date": "1988-01-01", "page_count": 208, "language": "Portuguese"},
+    {"id": 14, "title": "Design Patterns", "author": "Erich Gamma", "publisher": "Addison-Wesley", "published_date": "1994-10-21", "page_count": 395, "language": "English"},
+    {"id": 15, "title": "One Hundred Years of Solitude", "author": "Gabriel García Márquez", "publisher": "Editorial Sudamericana", "published_date": "1967-05-30", "page_count": 417, "language": "Spanish"},
+    {"id": 16, "title": "Python Crash Course", "author": "Eric Matthes", "publisher": "No Starch Press", "published_date": "2015-11-01", "page_count": 544, "language": "English"},
+    {"id": 17, "title": "The Art of Computer Programming", "author": "Donald Knuth", "publisher": "Addison-Wesley", "published_date": "1968-01-01", "page_count": 672, "language": "English"},
+    {"id": 18, "title": "Foundation", "author": "Isaac Asimov", "publisher": "Gnome Press", "published_date": "1951-05-01", "page_count": 255, "language": "English"},
+    {"id": 19, "title": "Structure and Interpretation of Computer Programs", "author": "Harold Abelson", "publisher": "MIT Press", "published_date": "1984-08-01", "page_count": 657, "language": "English"},
+    {"id": 20, "title": "The Little Prince", "author": "Antoine de Saint-Exupéry", "publisher": "Reynal & Hitchcock", "published_date": "1943-04-06", "page_count": 96, "language": "French"}
+]
