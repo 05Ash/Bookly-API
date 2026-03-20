@@ -1,10 +1,12 @@
 from typing import Optional, Dict, Any
 
-from fastapi import HTTPException, Request, status
+from fastapi import Depends, HTTPException, Request, status
 from fastapi.security.http import HTTPAuthorizationCredentials, HTTPBearer
+from sqlmodel.ext.asyncio.session import AsyncSession
 
 from .utils import decode_token
 from ..db.redis import token_in_blocklist
+from ..db.main import get_session
 
 class TokenBearer(HTTPBearer):
     def __init__(self, auto_error: bool = True):
@@ -70,3 +72,7 @@ class RefreshTokenBearer(TokenBearer):
                 status_code= status.HTTP_403_FORBIDDEN,
                 detail= "Please provide a referesh token"
             )
+
+def get_current_user(token_details: dict = Depends(AccessTokenBearer())
+                     ,session: AsyncSession = Depends(get_session)):
+     user_email = token_details["user"]["email"]

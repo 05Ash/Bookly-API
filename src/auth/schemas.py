@@ -1,7 +1,8 @@
 from datetime import datetime
 import uuid
-from pydantic import BaseModel, ConfigDict, Field, alias_generators
+from pydantic import BaseModel, ConfigDict, alias_generators
 from pydantic_partial import PartialModelMixin
+from sqlmodel import Field
 
 
 
@@ -19,6 +20,7 @@ class BaseSchema(BaseModel):
     last_name: str
     username: str = Field(min_length=3, max_length= 20)
     email: str = Field(max_length= 40)
+    role: str = Field(default = "user", sa_column_kwargs = {'server_default' : 'user'})
 
 class UserModel(BaseSchema):
     uid: uuid.UUID
