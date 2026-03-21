@@ -20,6 +20,7 @@ async def user_login(user_data: schemas.UserLoginModel, session: AsyncSession = 
     email = user_data.email
     password = user_data.password
     user = await auth_service.get_user_by_email(email, session)
+    # print(user)
     if not user or not verify_password(password, user.password_hash):
         raise HTTPException(
             status_code = status.HTTP_403_FORBIDDEN,
@@ -28,14 +29,17 @@ async def user_login(user_data: schemas.UserLoginModel, session: AsyncSession = 
     access_token = create_access_token(
         user_data = {
             "email" : email,
-            "user_uid": str(user.uid)
+            "user_uid": str(user.uid),
+            "role": str(user.role)
         })
+
     # print(access_token)
 
     refresh_token = create_access_token(
         user_data = {
             "email" : email,
-            "user_uid": str(user.uid)
+            "user_uid": str(user.uid),
+            "role": str(user.role)
         },
         expiry = timedelta(days = Config.REFRESH_TOKEN_EXPIRY),
         refresh = True

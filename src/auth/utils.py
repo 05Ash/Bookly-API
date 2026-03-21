@@ -24,13 +24,14 @@ def verify_password(password: str, hash: str) -> bool:
 def create_access_token(user_data: dict, expiry: timedelta | None = None, refresh: bool = False):
 
     payload = {}
+    # print(1,user_data)
     expire_time = datetime.now(timezone.utc) + (expiry if expiry is not None else timedelta(seconds= Config.ACCESS_TOKEN_EXPIRY))
     payload['user'] = user_data
     payload['exp'] = int(expire_time.timestamp())
     payload['jti'] = str(uuid.uuid4())
     payload['refresh'] = refresh
 
-    # print(payload)
+    # print("1", payload)
     token = jwt.encode(
         payload= payload,
         key = Config.JWT_SECRET,
@@ -47,7 +48,7 @@ def decode_token(token:str) -> dict:
             key = Config.JWT_SECRET,
             algorithms= Config.JWT_ALGORITHM
         )
-
+        print(token_data)
         return token_data
 
     except jwt.PyJWTError as e:

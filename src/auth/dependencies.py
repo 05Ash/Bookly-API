@@ -50,6 +50,7 @@ class TokenBearer(HTTPBearer):
 
 
         self.verify_token_data(token_data)
+        # print(token_data)
 
         return token_data
 
@@ -75,4 +76,10 @@ class RefreshTokenBearer(TokenBearer):
 
 def get_current_user(token_details: dict = Depends(AccessTokenBearer())
                      ,session: AsyncSession = Depends(get_session)):
-     user_email = token_details["user"]["email"]
+    user_email = token_details["user"]["email"]
+
+
+
+class RolesAuthorization():
+     def set_role_to_cache(self):
+          pass
